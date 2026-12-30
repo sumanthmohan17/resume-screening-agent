@@ -40,7 +40,10 @@ resume-screening-agent/
 │   ├── explainer.py               # Groq LLM client (retry + JSON mode) & offline fallback
 │   └── cli.py                     # CLI entry point, rich table, CSV/JSON/MD exporters
 ├── tests/
-│   └── test_pipeline.py           # 10 unit tests (offline, no API key required)
+│   ├── test_parser.py             # Parsing, formats, warnings, JD loading (7 tests)
+│   ├── test_extractor.py          # Skills, dates, education, stuffing checks (8 tests)
+│   ├── test_scorer.py             # Weights, calibration, tiers, ranking (5 tests)
+│   └── test_explainer_cli.py      # Groq mock, fallback & end-to-end CLI (6 tests)
 ├── SCORING_METHODOLOGY.md         # Formula, weights, model rationale & ablation findings
 ├── requirements.txt               # Pinned dependencies
 └── .env.example                   # Optional GROQ_API_KEY & model overrides
@@ -119,7 +122,7 @@ python -m src.cli --no-embeddings --no-llm
 python -m pytest -v
 ```
 
-All 10 tests run completely offline without an API key (`test_pipeline.py`).
+All 26 tests run completely offline without an API key (split across 4 files in `tests/`).
 
 ---
 
