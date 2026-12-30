@@ -1,0 +1,18 @@
+# Core parsing & data handling
+pypdf==7.4.2
+python-docx==1.2.0
+pandas==2.3.3
+numpy==2.2.6
+pydantic==2.14.4
+python-dotenv==1.2.5
+
+# NLP scoring & local ONNX Transformer embeddings (BAAI/bge-small-en-v1.5)
+scikit-learn==1.7.2
+fastembed==0.9.1
+
+# Optional Groq LLM reasoning layer (gracefully falls back offline if GROQ_API_KEY is unset)
+groq==1.7.0
+
+# CLI presentation & testing
+rich==15.0.0
+pytest==9.2.0
