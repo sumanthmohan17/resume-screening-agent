@@ -1,0 +1,1100 @@
+{
+  "generated_at": "2026-12-30T12:23:04.508852+00:00",
+  "job_title": "Junior AI Research Associate (NLP & Applied LLMs)",
+  "jd_file": "data\\job_description.txt",
+  "resumes_dir": "data\\resumes",
+  "total_candidates": 14,
+  "models": {
+    "embedding_model": "BAAI/bge-small-en-v1.5",
+    "lexical_method": "TF-IDF (1-2 grams, cosine similarity)",
+    "llm_model": "openai/gpt-oss-20b",
+    "llm_enabled": true
+  },
+  "weights": {
+    "semantic_similarity": 0.30000000000000004,
+    "tfidf_similarity": 0.15000000000000002,
+    "required_skills": 0.25000000000000006,
+    "preferred_skills": 0.10000000000000002,
+    "experience": 0.12000000000000001,
+    "education": 0.08000000000000002
+  },
+  "results": [
+    {
+      "rank": 1,
+      "hybrid_score": 84.38,
+      "tfidf_rank": 2,
+      "semantic_rank": 6,
+      "candidate_id": "CAND-01",
+      "candidate_name": "Arjun Nair",
+      "file_name": "01_arjun_nair_strong_ml.pdf",
+      "file_type": "pdf",
+      "word_count": 204,
+      "years_experience": 3.6,
+      "experience_evidence": "Date ranges: 3.6 yrs (stated: 3.0 yrs)",
+      "education_label": "Master's",
+      "keyword_stuffing_flag": false,
+      "keyword_stuffing_detail": "",
+      "tier": "Strong Fit",
+      "scores": {
+        "semantic_similarity": 0.7642,
+        "tfidf_similarity": 0.165,
+        "required_skill_ratio": 1.0,
+        "preferred_skill_ratio": 1.0,
+        "experience_score": 1.0,
+        "education_score": 1.0,
+        "stuffing_penalty": 0.0,
+        "total_score": 84.38,
+        "matched_required_skills": [
+          "python",
+          "machine learning",
+          "nlp",
+          "pytorch",
+          "scikit-learn",
+          "transformers",
+          "rag",
+          "llm",
+          "sql",
+          "pandas",
+          "git"
+        ],
+        "missing_required_skills": [],
+        "matched_preferred_skills": [
+          "fastapi",
+          "docker",
+          "hugging face",
+          "embeddings",
+          "vector database",
+          "mlflow",
+          "pytest",
+          "onnx",
+          "evaluation",
+          "ci/cd",
+          "numpy"
+        ],
+        "missing_preferred_skills": []
+      },
+      "explanation": {
+        "mode": "groq_llm",
+        "model_used": "openai/gpt-oss-20b",
+        "summary": "Arjun Nair has 3.6 years of relevant experience, fully covering all required skills for the Junior AI Research Associate role and exceeding the 1.5-year minimum. His resume demonstrates hands‑on work with RAG pipelines, Hugging Face Transformers, FastAPI, Docker, and evaluation benchmarks, which aligns closely with the job’s focus on applied LLMs. The high semantic similarity (0.7642) and total score of 84.38 justify the \"Strong Fit\" tier.",
+        "strengths": [
+          "Built and benchmarked a multi‑stage RAG pipeline that improved recall@5 from 0.68 to 0.87, showcasing deep NLP and vector‑database expertise.",
+          "Productionized inference endpoints using FastAPI, Docker, and CI/CD pipelines, demonstrating strong engineering and deployment skills.",
+          "Developed reproducible LLM evaluation harnesses and systematic ablations, evidencing rigorous experimentation and evaluation practices."
+        ],
+        "gaps": [],
+        "risk_flags": [],
+        "interview_questions": [
+          "Can you walk through the design choices and trade‑offs you considered when optimizing the RAG pipeline’s recall and latency?",
+          "How did you structure the CI/CD pipeline for the FastAPI inference service, and what testing strategies did you employ to ensure reliability?"
+        ]
+      },
+      "parse_warnings": []
+    },
+    {
+      "rank": 2,
+      "hybrid_score": 82.85,
+      "tfidf_rank": 1,
+      "semantic_rank": 3,
+      "candidate_id": "CAND-02",
+      "candidate_name": "Priya Menon",
+      "file_name": "02_priya_menon_strong_research.docx",
+      "file_type": "docx",
+      "word_count": 206,
+      "years_experience": 3.0,
+      "experience_evidence": "Date ranges: 3.0 yrs (stated: 2.5 yrs)",
+      "education_label": "Master's",
+      "keyword_stuffing_flag": false,
+      "keyword_stuffing_detail": "",
+      "tier": "Strong Fit",
+      "scores": {
+        "semantic_similarity": 0.7874,
+        "tfidf_similarity": 0.1727,
+        "required_skill_ratio": 0.9091,
+        "preferred_skill_ratio": 0.8182,
+        "experience_score": 1.0,
+        "education_score": 1.0,
+        "stuffing_penalty": 0.0,
+        "total_score": 82.85,
+        "matched_required_skills": [
+          "python",
+          "nlp",
+          "pytorch",
+          "scikit-learn",
+          "transformers",
+          "rag",
+          "llm",
+          "sql",
+          "pandas",
+          "git"
+        ],
+        "missing_required_skills": [
+          "machine learning"
+        ],
+        "matched_preferred_skills": [
+          "fastapi",
+          "docker",
+          "hugging face",
+          "embeddings",
+          "vector database",
+          "pytest",
+          "onnx",
+          "evaluation",
+          "numpy"
+        ],
+        "missing_preferred_skills": [
+          "mlflow",
+          "ci/cd"
+        ]
+      },
+      "explanation": {
+        "mode": "groq_llm",
+        "model_used": "openai/gpt-oss-20b",
+        "summary": "Priya Menon has 3 years of relevant experience, matching all required skills except the single missing \"machine learning\" keyword, and demonstrates strong proficiency in LLM fine‑tuning, RAG evaluation, and API deployment. Her score of 82.85 and semantic similarity of 0.7874 place her in the \"Strong Fit\" tier.",
+        "strengths": [
+          "Extensive hands‑on work fine‑tuning Transformer models with PyTorch and Hugging Face, including ONNX quantization for CPU deployment.",
+          "Developed automated evaluation suites and error‑analysis pipelines that reduced unsupported claims in RAG workflows by 34%.",
+          "Built lightweight demo APIs using FastAPI and Docker, showcasing end‑to‑end deployment skills."
+        ],
+        "gaps": [
+          "Missing explicit \"machine learning\" skill, though related concepts are present via scikit‑learn and evaluation work."
+        ],
+        "risk_flags": [],
+        "interview_questions": [
+          "Can you describe a project where you applied core machine learning principles (e.g., feature engineering, model selection, hyperparameter tuning) beyond the use of scikit‑learn?",
+          "How did you design your evaluation suite to detect hallucinations in LLM outputs, and what metrics did you prioritize?"
+        ]
+      },
+      "parse_warnings": []
+    },
+    {
+      "rank": 3,
+      "hybrid_score": 78.76,
+      "tfidf_rank": 5,
+      "semantic_rank": 1,
+      "candidate_id": "CAND-06",
+      "candidate_name": "Ananya Sharma",
+      "file_name": "06_ananya_sharma_junior_potential.txt",
+      "file_type": "txt",
+      "word_count": 169,
+      "years_experience": 1.1,
+      "experience_evidence": "Date ranges: 1.1 yrs (stated: 0.8 yrs)",
+      "education_label": "Bachelor's",
+      "keyword_stuffing_flag": false,
+      "keyword_stuffing_detail": "",
+      "tier": "Strong Fit",
+      "scores": {
+        "semantic_similarity": 0.8113,
+        "tfidf_similarity": 0.134,
+        "required_skill_ratio": 1.0,
+        "preferred_skill_ratio": 0.6364,
+        "experience_score": 0.7333,
+        "education_score": 0.85,
+        "stuffing_penalty": 0.0,
+        "total_score": 78.76,
+        "matched_required_skills": [
+          "python",
+          "machine learning",
+          "nlp",
+          "pytorch",
+          "scikit-learn",
+          "transformers",
+          "rag",
+          "llm",
+          "sql",
+          "pandas",
+          "git"
+        ],
+        "missing_required_skills": [],
+        "matched_preferred_skills": [
+          "fastapi",
+          "hugging face",
+          "embeddings",
+          "vector database",
+          "pytest",
+          "evaluation",
+          "numpy"
+        ],
+        "missing_preferred_skills": [
+          "docker",
+          "mlflow",
+          "onnx",
+          "ci/cd"
+        ]
+      },
+      "explanation": {
+        "mode": "groq_llm",
+        "model_used": "openai/gpt-oss-20b",
+        "summary": "Ananya demonstrates a strong match to the required skill set, with hands‑on experience in Python, PyTorch, Hugging Face Transformers, RAG pipelines, FastAPI, pytest, and Git, reflected in a high semantic similarity score of 0.81. The portfolio and internship projects provide concrete evidence of applied LLM and NLP work, justifying the \"Strong Fit\" tier and a total score of 78.76. However, the role’s minimum 1.5‑year experience and preferred master’s degree are not fully met, which slightly tempers the overall fit.",
+        "strengths": [
+          "Hands‑on implementation of RAG pipelines and citation‑grounded assistants using Python, Hugging Face, and FAISS vector database",
+          "Development of FastAPI backends with pytest unit tests and Git version control",
+          "Experience training sentiment classifiers with scikit‑learn and PyTorch on SQL and pandas datasets"
+        ],
+        "gaps": [
+          "Professional experience reported as 1.1 years, below the 1.5‑year minimum",
+          "Bachelor’s degree in place of the preferred master’s degree"
+        ],
+        "risk_flags": [
+          "Experience duration discrepancy (stated 0.8 yrs vs detected 1.1 yrs)",
+          "Education level below preferred (Bachelor's vs Master's)"
+        ],
+        "interview_questions": [
+          "Can you clarify the total duration of your professional experience and how it aligns with the 1.5‑year requirement?",
+          "How does your bachelor's background in AI & Data Science prepare you for the responsibilities that typically favor a master’s degree?"
+        ]
+      },
+      "parse_warnings": []
+    },
+    {
+      "rank": 4,
+      "hybrid_score": 77.08,
+      "tfidf_rank": 6,
+      "semantic_rank": 4,
+      "candidate_id": "CAND-04",
+      "candidate_name": "Meera Iyer",
+      "file_name": "04_meera_iyer_applied_nlp.pdf",
+      "file_type": "pdf",
+      "word_count": 156,
+      "years_experience": 2.6,
+      "experience_evidence": "Date ranges: 2.6 yrs (stated: 2.0 yrs)",
+      "education_label": "Bachelor's",
+      "keyword_stuffing_flag": false,
+      "keyword_stuffing_detail": "",
+      "tier": "Strong Fit",
+      "scores": {
+        "semantic_similarity": 0.78,
+        "tfidf_similarity": 0.1154,
+        "required_skill_ratio": 1.0,
+        "preferred_skill_ratio": 0.5455,
+        "experience_score": 1.0,
+        "education_score": 0.85,
+        "stuffing_penalty": 0.0,
+        "total_score": 77.08,
+        "matched_required_skills": [
+          "python",
+          "machine learning",
+          "nlp",
+          "pytorch",
+          "scikit-learn",
+          "transformers",
+          "rag",
+          "llm",
+          "sql",
+          "pandas",
+          "git"
+        ],
+        "missing_required_skills": [],
+        "matched_preferred_skills": [
+          "fastapi",
+          "docker",
+          "hugging face",
+          "embeddings",
+          "vector database",
+          "numpy"
+        ],
+        "missing_preferred_skills": [
+          "mlflow",
+          "pytest",
+          "onnx",
+          "evaluation",
+          "ci/cd"
+        ]
+      },
+      "explanation": {
+        "mode": "groq_llm",
+        "model_used": "openai/gpt-oss-20b",
+        "summary": "Meera Iyer has 2.6 years of relevant experience and a strong match with all required skills, achieving a 77.08 score and a semantic similarity of 0.78, which places her in the Strong Fit tier. Her work on RAG assistants, vector search, and REST APIs demonstrates practical expertise in NLP and LLMs. The only gap is the bachelor’s degree, which falls short of the preferred master’s level, but her technical depth compensates for this.",
+        "strengths": [
+          "Full match of required skills (Python, ML, NLP, PyTorch, scikit-learn, transformers, RAG, LLM, SQL, pandas, Git) and strong evidence of applied projects such as a customer‑support RAG assistant and baseline classifiers",
+          "Demonstrated experience with preferred tools (FastAPI, Docker, Hugging Face, embeddings, vector database, NumPy) and a 2‑year track record in shipping NLP products"
+        ],
+        "gaps": [
+          "Bachelor’s degree instead of the preferred master’s degree"
+        ],
+        "risk_flags": [],
+        "interview_questions": [
+          "Can you walk us through the architecture and key design decisions of the RAG assistant you built at Coromandel Cloud, especially how you integrated embeddings and the Chroma vector database?",
+          "How did you structure and optimize the REST inference APIs you deployed with FastAPI, and what were the main performance or scalability challenges you addressed?"
+        ]
+      },
+      "parse_warnings": []
+    },
+    {
+      "rank": 5,
+      "hybrid_score": 72.13,
+      "tfidf_rank": 4,
+      "semantic_rank": 8,
+      "candidate_id": "CAND-13",
+      "candidate_name": "Siddharth Joshi",
+      "file_name": "13_siddharth_joshi_phd_theory.pdf",
+      "file_type": "pdf",
+      "word_count": 132,
+      "years_experience": 3.6,
+      "experience_evidence": "Date ranges: 3.6 yrs (stated: 3.5 yrs)",
+      "education_label": "PhD",
+      "keyword_stuffing_flag": false,
+      "keyword_stuffing_detail": "",
+      "tier": "Strong Fit",
+      "scores": {
+        "semantic_similarity": 0.7329,
+        "tfidf_similarity": 0.1373,
+        "required_skill_ratio": 0.9091,
+        "preferred_skill_ratio": 0.4545,
+        "experience_score": 1.0,
+        "education_score": 1.0,
+        "stuffing_penalty": 0.0,
+        "total_score": 72.13,
+        "matched_required_skills": [
+          "python",
+          "machine learning",
+          "nlp",
+          "pytorch",
+          "scikit-learn",
+          "transformers",
+          "rag",
+          "llm",
+          "pandas",
+          "git"
+        ],
+        "missing_required_skills": [
+          "sql"
+        ],
+        "matched_preferred_skills": [
+          "hugging face",
+          "embeddings",
+          "pytest",
+          "evaluation",
+          "numpy"
+        ],
+        "missing_preferred_skills": [
+          "fastapi",
+          "docker",
+          "vector database",
+          "mlflow",
+          "onnx",
+          "ci/cd"
+        ]
+      },
+      "explanation": {
+        "mode": "groq_llm",
+        "model_used": "openai/gpt-oss-20b",
+        "summary": "Siddharth Joshi has 3.5 years of research experience and a PhD in NLP, meeting the minimum 1.5‑year requirement and exceeding the preferred education level. His resume demonstrates strong alignment with all required skills—Python, machine learning, NLP, PyTorch, scikit‑learn, transformers, RAG, LLM, pandas, and Git—while also covering most preferred skills such as Hugging Face, embeddings, pytest, evaluation, and NumPy. The computed semantic similarity of 0.733 and total score of 72.13 place him in the \"Strong Fit\" tier, though the absence of SQL slightly lowers the match.",
+        "strengths": [
+          "3.5 years of research experience and a PhD in NLP, exceeding the role’s experience and education requirements",
+          "Comprehensive coverage of required skills—Python, PyTorch, transformers, scikit‑learn, RAG, LLM, pandas, Git—validated by project descriptions",
+          "Strong evidence of preferred skills, including Hugging Face, embeddings, pytest, evaluation, and NumPy, as shown in the resume’s skill list and project implementations"
+        ],
+        "gaps": [
+          "Missing required skill: SQL, which is not mentioned in the resume"
+        ],
+        "risk_flags": [],
+        "interview_questions": [
+          "Can you walk us through a recent project where you applied Retrieval-Augmented Generation (RAG) to improve model faithfulness, and what evaluation metrics you used?",
+          "Given that SQL is a required skill for this role, how would you approach integrating database queries into your NLP pipeline, or can you describe any experience you have with data extraction or manipulation that might involve SQL?"
+        ]
+      },
+      "parse_warnings": []
+    },
+    {
+      "rank": 6,
+      "hybrid_score": 66.04,
+      "tfidf_rank": 7,
+      "semantic_rank": 5,
+      "candidate_id": "CAND-14",
+      "candidate_name": "Tanya Kapoor",
+      "file_name": "14_tanya_kapoor_fresh_grad_mlops.txt",
+      "file_type": "txt",
+      "word_count": 126,
+      "years_experience": 1.6,
+      "experience_evidence": "Date ranges: 1.6 yrs (stated: 1.5 yrs)",
+      "education_label": "Bachelor's",
+      "keyword_stuffing_flag": false,
+      "keyword_stuffing_detail": "",
+      "tier": "Good Fit",
+      "scores": {
+        "semantic_similarity": 0.7671,
+        "tfidf_similarity": 0.1099,
+        "required_skill_ratio": 0.5455,
+        "preferred_skill_ratio": 0.7273,
+        "experience_score": 1.0,
+        "education_score": 0.85,
+        "stuffing_penalty": 0.0,
+        "total_score": 66.04,
+        "matched_required_skills": [
+          "python",
+          "machine learning",
+          "scikit-learn",
+          "sql",
+          "pandas",
+          "git"
+        ],
+        "missing_required_skills": [
+          "nlp",
+          "pytorch",
+          "transformers",
+          "rag",
+          "llm"
+        ],
+        "matched_preferred_skills": [
+          "fastapi",
+          "docker",
+          "embeddings",
+          "mlflow",
+          "pytest",
+          "onnx",
+          "ci/cd",
+          "numpy"
+        ],
+        "missing_preferred_skills": [
+          "hugging face",
+          "vector database",
+          "evaluation"
+        ]
+      },
+      "explanation": {
+        "mode": "groq_llm",
+        "model_used": "openai/gpt-oss-20b",
+        "summary": "Tanya has 1.6 years of relevant experience, meeting the minimum requirement, and demonstrates strong proficiency in core MLOps tools such as Python, scikit‑learn, SQL, pandas, Git, Docker, FastAPI, MLflow, and CI/CD. Her work on containerized inference services, automated model registry workflows, and a sentence‑embedding endpoint via ONNX aligns well with the role’s preferred skill set, earning a Good Fit tier with a 66.04 score. However, she lacks direct experience with NLP frameworks, PyTorch, transformers, RAG, and LLMs, which are key for the research focus.",
+        "strengths": [
+          "1.5‑year track record deploying scikit‑learn models and building SQL pipelines",
+          "Containerized FastAPI inference services with Docker and CI/CD pipelines",
+          "Automated MLflow tracking and unit testing with pytest"
+        ],
+        "gaps": [
+          "No experience with NLP libraries or frameworks (e.g., PyTorch, transformers)",
+          "No demonstrated work on Retrieval‑Augmented Generation or LLM deployment",
+          "Limited exposure to advanced NLP tasks beyond basic embeddings"
+        ],
+        "risk_flags": [],
+        "interview_questions": [
+          "Can you describe a project where you applied NLP techniques or embeddings, and how you evaluated their performance?",
+          "How would you approach integrating a transformer‑based model into a production pipeline, and what tools or frameworks would you use?"
+        ]
+      },
+      "parse_warnings": []
+    },
+    {
+      "rank": 7,
+      "hybrid_score": 58.07,
+      "tfidf_rank": 9,
+      "semantic_rank": 10,
+      "candidate_id": "CAND-05",
+      "candidate_name": "Vikram Deshmukh",
+      "file_name": "05_vikram_deshmukh_data_scientist.docx",
+      "file_type": "docx",
+      "word_count": 152,
+      "years_experience": 5.0,
+      "experience_evidence": "Date ranges: 5.0 yrs (stated: 4.0 yrs)",
+      "education_label": "Master's",
+      "keyword_stuffing_flag": false,
+      "keyword_stuffing_detail": "",
+      "tier": "Good Fit",
+      "scores": {
+        "semantic_similarity": 0.7201,
+        "tfidf_similarity": 0.0662,
+        "required_skill_ratio": 0.6364,
+        "preferred_skill_ratio": 0.2727,
+        "experience_score": 1.0,
+        "education_score": 1.0,
+        "stuffing_penalty": 0.0,
+        "total_score": 58.07,
+        "matched_required_skills": [
+          "python",
+          "machine learning",
+          "nlp",
+          "scikit-learn",
+          "sql",
+          "pandas",
+          "git"
+        ],
+        "missing_required_skills": [
+          "pytorch",
+          "transformers",
+          "rag",
+          "llm"
+        ],
+        "matched_preferred_skills": [
+          "embeddings",
+          "mlflow",
+          "numpy"
+        ],
+        "missing_preferred_skills": [
+          "fastapi",
+          "docker",
+          "hugging face",
+          "vector database",
+          "pytest",
+          "onnx",
+          "evaluation",
+          "ci/cd"
+        ]
+      },
+      "explanation": {
+        "mode": "groq_llm",
+        "model_used": "openai/gpt-oss-20b",
+        "summary": "Vikram Deshmukh has 5 years of data science experience, a master’s degree, and a strong match with the core requirements (Python, ML, NLP, scikit‑learn, SQL, pandas, Git). He also demonstrates relevant tooling (MLflow, embeddings) but lacks exposure to key LLM technologies such as PyTorch, Transformers, RAG, and large‑model fine‑tuning, which explains the moderate score of 58.07 and the \"Good Fit\" tier.",
+        "strengths": [
+          "5‑year experience with machine learning and NLP tools, including scikit‑learn, pandas, SQL, and embeddings;",
+          "Proven track record of experiment tracking and reproducible pipelines using MLflow and Git;",
+          "Master’s degree in Data Science, meeting the preferred education level."
+        ],
+        "gaps": [
+          "No evidence of experience with PyTorch, Transformers, RAG, or large‑language‑model fine‑tuning;",
+          "Limited depth in advanced NLP frameworks beyond basic TF‑IDF and sentence embeddings;",
+          "No mention of deep learning or GPU‑accelerated model training."
+        ],
+        "risk_flags": [],
+        "interview_questions": [
+          "Can you walk us through a project where you applied embeddings for an NLP task and the impact it had?",
+          "How would you approach fine‑tuning a transformer model for a domain‑specific application, and what tools or frameworks would you use?"
+        ]
+      },
+      "parse_warnings": []
+    },
+    {
+      "rank": 8,
+      "hybrid_score": 57.12,
+      "tfidf_rank": 3,
+      "semantic_rank": 2,
+      "candidate_id": "CAND-08",
+      "candidate_name": "Sneha Patel",
+      "file_name": "08_sneha_patel_keyword_stuffer.txt",
+      "file_type": "txt",
+      "word_count": 178,
+      "years_experience": 2.0,
+      "experience_evidence": "Date ranges: 2.0 yrs",
+      "education_label": "Diploma / Associate",
+      "keyword_stuffing_flag": true,
+      "keyword_stuffing_detail": "Keyword stuffing detected: adjacent duplicates [python (4x), pytorch (3x), nlp (3x), llm (3x), rag (3x)]; extreme repeated skills [python (7x), nlp (6x), pytorch (6x), transformers (6x), rag (6x)]; extreme skill-keyword density (49%)",
+      "tier": "Partial Fit",
+      "scores": {
+        "semantic_similarity": 0.7953,
+        "tfidf_similarity": 0.1603,
+        "required_skill_ratio": 1.0,
+        "preferred_skill_ratio": 1.0,
+        "experience_score": 1.0,
+        "education_score": 0.4,
+        "stuffing_penalty": 25.0,
+        "total_score": 57.12,
+        "matched_required_skills": [
+          "python",
+          "machine learning",
+          "nlp",
+          "pytorch",
+          "scikit-learn",
+          "transformers",
+          "rag",
+          "llm",
+          "sql",
+          "pandas",
+          "git"
+        ],
+        "missing_required_skills": [],
+        "matched_preferred_skills": [
+          "fastapi",
+          "docker",
+          "hugging face",
+          "embeddings",
+          "vector database",
+          "mlflow",
+          "pytest",
+          "onnx",
+          "evaluation",
+          "ci/cd",
+          "numpy"
+        ],
+        "missing_preferred_skills": []
+      },
+      "explanation": {
+        "mode": "groq_llm",
+        "model_used": "openai/gpt-oss-20b",
+        "summary": "Sneha Patel meets the minimum 1.5 years of experience and demonstrates a strong technical skill set aligned with the role’s requirements, earning a 57.12 score and a partial fit tier. However, her education is a diploma rather than the preferred master’s degree, and her work history is limited to IT support rather than direct AI research, raising concerns about domain depth. The resume also shows significant keyword stuffing, which may inflate the skill match score.",
+        "strengths": [
+          "Matches all required technical skills (Python, NLP, PyTorch, transformers, RAG, LLM, SQL, pandas, scikit‑learn, git) and many preferred skills (FastAPI, Docker, Hugging Face, embeddings, vector database, MLflow, pytest, ONNX, CI/CD, numpy)",
+          "Semantic similarity score of 0.7953 indicates strong alignment with the job description",
+          "Has 2 years of professional experience, exceeding the 1.5‑year minimum"
+        ],
+        "gaps": [
+          "Education level is a diploma/associate, not the preferred master’s degree",
+          "Professional experience is in IT support, lacking direct AI research or applied LLM work",
+          "No evidence of research publications or project depth in AI"
+        ],
+        "risk_flags": [
+          "Keyword stuffing detected with high density (49%) and repeated skill entries, potentially inflating the match score"
+        ],
+        "interview_questions": [
+          "Can you describe a project where you applied NLP or LLM techniques in a research or production setting, and what challenges you faced?",
+          "How would you approach designing and evaluating a retrieval‑augmented generation (RAG) system for a new domain, and what metrics would you use to assess its performance?"
+        ]
+      },
+      "parse_warnings": []
+    },
+    {
+      "rank": 9,
+      "hybrid_score": 55.01,
+      "tfidf_rank": 8,
+      "semantic_rank": 7,
+      "candidate_id": "CAND-07",
+      "candidate_name": "Karthik Reddy",
+      "file_name": "07_karthik_reddy_backend_ml_adjacent.pdf",
+      "file_type": "pdf",
+      "word_count": 114,
+      "years_experience": 3.6,
+      "experience_evidence": "Date ranges: 3.6 yrs (stated: 3.0 yrs)",
+      "education_label": "Bachelor's",
+      "keyword_stuffing_flag": false,
+      "keyword_stuffing_detail": "",
+      "tier": "Partial Fit",
+      "scores": {
+        "semantic_similarity": 0.7499,
+        "tfidf_similarity": 0.0885,
+        "required_skill_ratio": 0.3636,
+        "preferred_skill_ratio": 0.3636,
+        "experience_score": 1.0,
+        "education_score": 0.85,
+        "stuffing_penalty": 0.0,
+        "total_score": 55.01,
+        "matched_required_skills": [
+          "python",
+          "llm",
+          "sql",
+          "git"
+        ],
+        "missing_required_skills": [
+          "machine learning",
+          "nlp",
+          "pytorch",
+          "scikit-learn",
+          "transformers",
+          "rag",
+          "pandas"
+        ],
+        "matched_preferred_skills": [
+          "fastapi",
+          "docker",
+          "pytest",
+          "ci/cd"
+        ],
+        "missing_preferred_skills": [
+          "hugging face",
+          "embeddings",
+          "vector database",
+          "mlflow",
+          "onnx",
+          "evaluation",
+          "numpy"
+        ]
+      },
+      "explanation": {
+        "mode": "groq_llm",
+        "model_used": "openai/gpt-oss-20b",
+        "summary": "Karthik Reddy brings 3.6 years of backend engineering experience with strong Python, FastAPI, SQL, Docker, CI/CD, and basic LLM integration skills, which aligns with several required and preferred competencies. However, the résumé lacks core machine‑learning and NLP expertise (e.g., PyTorch, scikit‑learn, transformers, pandas, RAG) and the preferred master’s degree, leading to a partial fit score of 55.01.",
+        "strengths": [
+          "3.6 years of experience in building scalable Python/ FastAPI services with SQL databases and Docker deployments",
+          "Demonstrated CI/CD pipeline management using GitHub Actions, pytest, and Kubernetes",
+          "Integrated third‑party LLM API endpoints, evidencing familiarity with LLM concepts"
+        ],
+        "gaps": [
+          "Missing core ML/NLP skills such as machine learning, nlp, pytorch, scikit‑learn, transformers, rag, pandas",
+          "Bachelor’s degree instead of preferred master’s",
+          "No explicit experience with pandas or scikit‑learn"
+        ],
+        "risk_flags": [],
+        "interview_questions": [
+          "Can you describe a project where you applied machine‑learning or NLP techniques beyond basic LLM API calls?",
+          "How did you design and test the LLM integration prototype, and what challenges did you encounter?"
+        ]
+      },
+      "parse_warnings": []
+    },
+    {
+      "rank": 10,
+      "hybrid_score": 51.09,
+      "tfidf_rank": 11,
+      "semantic_rank": 11,
+      "candidate_id": "CAND-09",
+      "candidate_name": "Dev Bhattacharya",
+      "file_name": "09_dev_bhattacharya_cv_specialist.docx",
+      "file_type": "docx",
+      "word_count": 131,
+      "years_experience": 3.5,
+      "experience_evidence": "Date ranges: 3.5 yrs (stated: 3.0 yrs)",
+      "education_label": "Master's",
+      "keyword_stuffing_flag": false,
+      "keyword_stuffing_detail": "",
+      "tier": "Partial Fit",
+      "scores": {
+        "semantic_similarity": 0.7055,
+        "tfidf_similarity": 0.0553,
+        "required_skill_ratio": 0.3636,
+        "preferred_skill_ratio": 0.4545,
+        "experience_score": 1.0,
+        "education_score": 1.0,
+        "stuffing_penalty": 0.0,
+        "total_score": 51.09,
+        "matched_required_skills": [
+          "python",
+          "machine learning",
+          "pytorch",
+          "git"
+        ],
+        "missing_required_skills": [
+          "nlp",
+          "scikit-learn",
+          "transformers",
+          "rag",
+          "llm",
+          "sql",
+          "pandas"
+        ],
+        "matched_preferred_skills": [
+          "docker",
+          "pytest",
+          "onnx",
+          "evaluation",
+          "numpy"
+        ],
+        "missing_preferred_skills": [
+          "fastapi",
+          "hugging face",
+          "embeddings",
+          "vector database",
+          "mlflow",
+          "ci/cd"
+        ]
+      },
+      "explanation": {
+        "mode": "groq_llm",
+        "model_used": "openai/gpt-oss-20b",
+        "summary": "Dev has 3.5 years of ML experience, strong in PyTorch, ONNX, Docker, and evaluation, but lacks core NLP and LLM skills required for the role. The semantic similarity score of 0.7055 indicates moderate alignment, while missing several key technologies pushes the candidate to a Partial Fit tier.",
+        "strengths": [
+          "Proficient in PyTorch and ONNX for model training and deployment",
+          "Experience with Docker, pytest, and reproducible evaluation pipelines",
+          "Strong background in computer vision and robotics, demonstrating ability to work with complex ML systems"
+        ],
+        "gaps": [
+          "No evidence of NLP, transformers, or LLM experience",
+          "Missing key tools such as scikit-learn, pandas, and SQL",
+          "Limited exposure to RAG and advanced evaluation metrics beyond mAP"
+        ],
+        "risk_flags": [
+          "future employment dates",
+          "domain mismatch"
+        ],
+        "interview_questions": [
+          "Can you describe any NLP or transformer-based projects you have worked on, even if they were part of a broader computer vision pipeline?",
+          "How would you approach building a retrieval-augmented generation system using the tools you are familiar with, and what challenges would you anticipate?"
+        ]
+      },
+      "parse_warnings": []
+    },
+    {
+      "rank": 11,
+      "hybrid_score": 48.79,
+      "tfidf_rank": 10,
+      "semantic_rank": 9,
+      "candidate_id": "CAND-03",
+      "candidate_name": "Rohan Kulkarni",
+      "file_name": "03_rohan_kulkarni_semantic_switcher.txt",
+      "file_type": "txt",
+      "word_count": 218,
+      "years_experience": 4.5,
+      "experience_evidence": "Date ranges: 4.5 yrs",
+      "education_label": "Master's",
+      "keyword_stuffing_flag": false,
+      "keyword_stuffing_detail": "",
+      "tier": "Partial Fit",
+      "scores": {
+        "semantic_similarity": 0.73,
+        "tfidf_similarity": 0.0632,
+        "required_skill_ratio": 0.2727,
+        "preferred_skill_ratio": 0.1818,
+        "experience_score": 1.0,
+        "education_score": 1.0,
+        "stuffing_penalty": 0.0,
+        "total_score": 48.79,
+        "matched_required_skills": [
+          "python",
+          "sql",
+          "git"
+        ],
+        "missing_required_skills": [
+          "machine learning",
+          "nlp",
+          "pytorch",
+          "scikit-learn",
+          "transformers",
+          "rag",
+          "llm",
+          "pandas"
+        ],
+        "matched_preferred_skills": [
+          "docker",
+          "evaluation"
+        ],
+        "missing_preferred_skills": [
+          "fastapi",
+          "hugging face",
+          "embeddings",
+          "vector database",
+          "mlflow",
+          "pytest",
+          "onnx",
+          "ci/cd",
+          "numpy"
+        ]
+      },
+      "explanation": {
+        "mode": "groq_llm",
+        "model_used": "openai/gpt-oss-20b",
+        "summary": "Rohan has 4.5 years of experience and demonstrates strong Python, SQL, and Git skills, which align with the core requirements of the Junior AI Research Associate role. However, the resume lacks explicit experience with key machine‑learning frameworks (PyTorch, scikit‑learn, Transformers), LLM/RAG technologies, and Pandas, resulting in a partial fit and a moderate score of 48.79.",
+        "strengths": [
+          "Python programming for data ingestion and model deployment",
+          "SQL interaction with PostgreSQL for relational data processing",
+          "Containerization of models using Linux containers (Docker) and source‑control practices with Git"
+        ],
+        "gaps": [
+          "No explicit mention of PyTorch or other deep‑learning frameworks",
+          "No evidence of working with Transformers, RAG, or LLM pipelines",
+          "No use of Pandas for tabular data manipulation noted"
+        ],
+        "risk_flags": [],
+        "interview_questions": [
+          "Can you describe a project where you built and deployed a neural language model, including which deep‑learning framework you used and how you managed the training pipeline?",
+          "How have you approached retrieval‑augmented generation or LLM‑based retrieval systems, and what challenges did you encounter during implementation?"
+        ]
+      },
+      "parse_warnings": []
+    },
+    {
+      "rank": 12,
+      "hybrid_score": 36.72,
+      "tfidf_rank": 12,
+      "semantic_rank": 13,
+      "candidate_id": "CAND-10",
+      "candidate_name": "Kavya Rao",
+      "file_name": "10_kavya_rao_bi_analyst.pdf",
+      "file_type": "pdf",
+      "word_count": 104,
+      "years_experience": 2.6,
+      "experience_evidence": "Date ranges: 2.6 yrs (stated: 2.0 yrs)",
+      "education_label": "Bachelor's",
+      "keyword_stuffing_flag": false,
+      "keyword_stuffing_detail": "",
+      "tier": "Low Fit",
+      "scores": {
+        "semantic_similarity": 0.6521,
+        "tfidf_similarity": 0.0303,
+        "required_skill_ratio": 0.2727,
+        "preferred_skill_ratio": 0.0,
+        "experience_score": 1.0,
+        "education_score": 0.85,
+        "stuffing_penalty": 0.0,
+        "total_score": 36.72,
+        "matched_required_skills": [
+          "python",
+          "sql",
+          "pandas"
+        ],
+        "missing_required_skills": [
+          "machine learning",
+          "nlp",
+          "pytorch",
+          "scikit-learn",
+          "transformers",
+          "rag",
+          "llm",
+          "git"
+        ],
+        "matched_preferred_skills": [],
+        "missing_preferred_skills": [
+          "fastapi",
+          "docker",
+          "hugging face",
+          "embeddings",
+          "vector database",
+          "mlflow",
+          "pytest",
+          "onnx",
+          "evaluation",
+          "ci/cd",
+          "numpy"
+        ]
+      },
+      "explanation": {
+        "mode": "groq_llm",
+        "model_used": "openai/gpt-oss-20b",
+        "summary": "Kavya Rao has 2.6 years of BI experience and demonstrates solid SQL, Python, and pandas skills, meeting the minimum experience requirement but falling short of the preferred master's degree and core NLP/ML competencies. The low total score (36.72) reflects missing critical skills such as machine learning, NLP, PyTorch, scikit-learn, transformers, RAG, LLM, and Git, resulting in a Low Fit tier.",
+        "strengths": [
+          "2.6 years of professional experience in BI and data analysis",
+          "Proficient in SQL, Python, and pandas as evidenced by dashboard development and data cleaning tasks",
+          "Experience building Power BI and Tableau dashboards for executive reporting"
+        ],
+        "gaps": [
+          "No evidence of machine learning, NLP, or LLM experience",
+          "No use of PyTorch, scikit-learn, or transformers",
+          "No mention of Git or version control practices"
+        ],
+        "risk_flags": [],
+        "interview_questions": [
+          "Can you describe any projects where you applied machine learning or NLP techniques, and what tools or libraries you used?",
+          "How comfortable are you with version control systems like Git, and can you provide an example of how you used Git in a collaborative project?"
+        ]
+      },
+      "parse_warnings": []
+    },
+    {
+      "rank": 13,
+      "hybrid_score": 33.82,
+      "tfidf_rank": 13,
+      "semantic_rank": 12,
+      "candidate_id": "CAND-11",
+      "candidate_name": "Farhan Siddiqui",
+      "file_name": "11_farhan_siddiqui_frontend_dev.txt",
+      "file_type": "txt",
+      "word_count": 102,
+      "years_experience": 2.7,
+      "experience_evidence": "Date ranges: 2.7 yrs (stated: 2.5 yrs)",
+      "education_label": "Bachelor's",
+      "keyword_stuffing_flag": false,
+      "keyword_stuffing_detail": "",
+      "tier": "Low Fit",
+      "scores": {
+        "semantic_similarity": 0.6692,
+        "tfidf_similarity": 0.0167,
+        "required_skill_ratio": 0.0909,
+        "preferred_skill_ratio": 0.0909,
+        "experience_score": 1.0,
+        "education_score": 0.85,
+        "stuffing_penalty": 0.0,
+        "total_score": 33.82,
+        "matched_required_skills": [
+          "git"
+        ],
+        "missing_required_skills": [
+          "python",
+          "machine learning",
+          "nlp",
+          "pytorch",
+          "scikit-learn",
+          "transformers",
+          "rag",
+          "llm",
+          "sql",
+          "pandas"
+        ],
+        "matched_preferred_skills": [
+          "ci/cd"
+        ],
+        "missing_preferred_skills": [
+          "fastapi",
+          "docker",
+          "hugging face",
+          "embeddings",
+          "vector database",
+          "mlflow",
+          "pytest",
+          "onnx",
+          "evaluation",
+          "numpy"
+        ]
+      },
+      "explanation": {
+        "mode": "groq_llm",
+        "model_used": "openai/gpt-oss-20b",
+        "summary": "Farhan Siddiqui has 2.7 years of frontend development experience and a Bachelor’s degree, but lacks the core AI, NLP, and LLM skills required for the Junior AI Research Associate role. The resume only shows proficiency in Git and CI/CD, with no evidence of Python, machine learning, or related technologies, resulting in a low fit score of 33.82.",
+        "strengths": [
+          "Demonstrated use of Git and GitHub Actions CI/CD for deployments",
+          "Experience with TypeScript and modern JavaScript frameworks (React, Next.js)",
+          "Worked on automated UI testing with Playwright"
+        ],
+        "gaps": [
+          "No evidence of Python, machine learning, NLP, PyTorch, scikit-learn, transformers, RAG, LLM, SQL, or pandas skills",
+          "Bachelor’s degree instead of preferred master’s",
+          "No experience or coursework in AI or data science domains"
+        ],
+        "risk_flags": [],
+        "interview_questions": [
+          "Can you describe any projects or coursework where you used Python for machine learning or NLP tasks, and what libraries you employed?",
+          "How would you approach learning and applying LLMs or transformer models in a research setting, given your current frontend background?"
+        ]
+      },
+      "parse_warnings": []
+    },
+    {
+      "rank": 14,
+      "hybrid_score": 29.45,
+      "tfidf_rank": 14,
+      "semantic_rank": 14,
+      "candidate_id": "CAND-12",
+      "candidate_name": "Neha Verma",
+      "file_name": "12_neha_verma_marketing_mgr.docx",
+      "file_type": "docx",
+      "word_count": 108,
+      "years_experience": 4.0,
+      "experience_evidence": "Date ranges: 3.9 yrs (stated: 4.0 yrs)",
+      "education_label": "Master's",
+      "keyword_stuffing_flag": false,
+      "keyword_stuffing_detail": "",
+      "tier": "Low Fit",
+      "scores": {
+        "semantic_similarity": 0.6515,
+        "tfidf_similarity": 0.0037,
+        "required_skill_ratio": 0.0,
+        "preferred_skill_ratio": 0.0,
+        "experience_score": 1.0,
+        "education_score": 1.0,
+        "stuffing_penalty": 0.0,
+        "total_score": 29.45,
+        "matched_required_skills": [],
+        "missing_required_skills": [
+          "python",
+          "machine learning",
+          "nlp",
+          "pytorch",
+          "scikit-learn",
+          "transformers",
+          "rag",
+          "llm",
+          "sql",
+          "pandas",
+          "git"
+        ],
+        "matched_preferred_skills": [],
+        "missing_preferred_skills": [
+          "fastapi",
+          "docker",
+          "hugging face",
+          "embeddings",
+          "vector database",
+          "mlflow",
+          "pytest",
+          "onnx",
+          "evaluation",
+          "ci/cd",
+          "numpy"
+        ]
+      },
+      "explanation": {
+        "mode": "groq_llm",
+        "model_used": "openai/gpt-oss-20b",
+        "summary": "Neha Verma has 4 years of marketing experience and an MBA, but the resume shows no evidence of the core AI, NLP, or LLM skills required for the Junior AI Research Associate role. The computed score of 29.45 reflects the absence of all matched required skills and a very low tfidf similarity. Consequently, the candidate is classified as Low Fit.",
+        "strengths": [
+          "4 years of experience as a Marketing Manager with demonstrated success in paid acquisition and SEO audits",
+          "Strong background in content strategy and copywriting, indicating analytical and communication skills"
+        ],
+        "gaps": [
+          "No evidence of Python, machine learning, NLP, PyTorch, scikit-learn, transformers, RAG, LLM, SQL, pandas, or Git usage",
+          "Missing any academic or project work related to AI or data science"
+        ],
+        "risk_flags": [],
+        "interview_questions": [
+          "Can you describe any experience you have with programming, data analysis, or machine learning projects, even if informal or self‑taught?",
+          "What interests you about transitioning from digital marketing to AI research, and how do you plan to acquire the necessary technical skills?"
+        ]
+      },
+      "parse_warnings": []
+    }
+  ]
+}

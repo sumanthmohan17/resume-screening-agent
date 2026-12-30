@@ -141,8 +141,8 @@ class CandidateExplainer:
         api_key: str | None = None,
         model: str | None = None,
         use_llm: bool = True,
-        min_interval_seconds: float = 0.6,
-        max_retries: int = 3,
+        min_interval_seconds: float = 2.5,
+        max_retries: int = 4,
     ) -> None:
         resolved_key = api_key if api_key is not None else os.getenv("GROQ_API_KEY")
         self.model = (model or os.getenv("GROQ_MODEL") or DEFAULT_GROQ_MODEL).strip()
@@ -233,7 +233,8 @@ class CandidateExplainer:
                         {"role": "user", "content": user_prompt},
                     ],
                     temperature=0.1,
-                    max_tokens=600,
+                    max_tokens=1500,
+                    response_format={"type": "json_object"},
                 )
                 content = response.choices[0].message.content or ""
                 parsed = json.loads(_strip_code_fences(content))
