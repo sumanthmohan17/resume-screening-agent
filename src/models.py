@@ -99,7 +99,7 @@ class ScoreBreakdown(BaseModel):
     preferred_skill_ratio: float = Field(ge=0.0, le=1.0)
     experience_score: float = Field(ge=0.0, le=1.0)
     education_score: float = Field(ge=0.0, le=1.0)
-    stuffing_penalty: float = Field(ge=0.0, le=20.0, default=0.0)
+    stuffing_penalty: float = Field(ge=0.0, le=30.0, default=0.0)
     total_score: float = Field(ge=0.0, le=100.0)
     matched_required_skills: list[str] = Field(default_factory=list)
     missing_required_skills: list[str] = Field(default_factory=list)

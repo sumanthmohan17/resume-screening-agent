@@ -19,7 +19,23 @@ from src.models import (
 
 logger = logging.getLogger(__name__)
 
-STUFFING_PENALTY_POINTS = 18.0
+STUFFING_PENALTY_POINTS = 25.0
+
+# Fixed, corpus-independent calibration bounds for combining heterogeneous similarity scales.
+# Raw cosine similarities are always preserved in ScoreBreakdown for full transparency.
+BGE_SIM_FLOOR = 0.55
+BGE_SIM_CEIL = 0.88
+TFIDF_SIM_CEIL = 0.25
+
+
+def calibrate_semantic_similarity(raw_cos: float) -> float:
+    """Rescale BGE-small cosine similarity to counter known dense-encoder anisotropy."""
+    return max(0.0, min(1.0, (raw_cos - BGE_SIM_FLOOR) / (BGE_SIM_CEIL - BGE_SIM_FLOOR)))
+
+
+def calibrate_tfidf_similarity(raw_cos: float) -> float:
+    """Rescale 1-2 gram TF-IDF cosine similarity (typically 0.0-0.25 on JD vs resume pairs)."""
+    return max(0.0, min(1.0, raw_cos / TFIDF_SIM_CEIL))
 
 _EDU_NAME_TO_LEVEL: dict[str, EducationLevel] = {
     "diploma": EducationLevel.DIPLOMA,
@@ -161,9 +177,15 @@ def score_candidates(
         exp_score = _score_experience(resume.years_experience, jd.min_years_experience)
         edu_score = _score_education(resume.education_level, jd.preferred_education)
 
+        if embed_label == "disabled (tfidf-only)" or embed_label == "tfidf-fallback":
+            sem_effective = calibrate_tfidf_similarity(sem_sim)
+        else:
+            sem_effective = calibrate_semantic_similarity(sem_sim)
+        tfidf_effective = calibrate_tfidf_similarity(tfidf_sim)
+
         raw_weighted = (
-            w.semantic_similarity * sem_sim
-            + w.tfidf_similarity * tfidf_sim
+            w.semantic_similarity * sem_effective
+            + w.tfidf_similarity * tfidf_effective
             + w.required_skills * req_ratio
             + w.preferred_skills * pref_ratio
             + w.experience * exp_score

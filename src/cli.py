@@ -22,7 +22,7 @@ from src.models import CandidateResult, ScoringWeights
 from src.parser import extract_document_text, load_job_description, load_resume_files
 from src.scorer import classify_tier, score_candidates
 
-console = Console()
+console = Console(width=105)
 
 
 def _tier_style(tier: str) -> str:
@@ -161,17 +161,17 @@ def print_summary(
     )
 
     table = Table(title="Ranked Candidate Shortlist", show_lines=False, header_style="bold magenta")
-    table.add_column("Rank", justify="right", width=4)
-    table.add_column("Candidate", min_width=18)
+    table.add_column("#", justify="right", width=2)
+    table.add_column("Candidate", min_width=16, max_width=20)
     table.add_column("Fmt", justify="center", width=4)
-    table.add_column("Score", justify="right", width=6)
+    table.add_column("Score", justify="right", width=5)
     table.add_column("Tier", width=11)
-    table.add_column("Sem", justify="right", width=5)
+    table.add_column("Sem", justify="right", width=4)
     table.add_column("TFIDF", justify="right", width=5)
     table.add_column("Req", justify="center", width=5)
-    table.add_column("Exp", justify="right", width=5)
-    table.add_column("Δ(TF→Hyb)", justify="right", width=9)
-    table.add_column("Flags", width=10)
+    table.add_column("Exp", justify="right", width=4)
+    table.add_column("ΔTF", justify="right", width=3)
+    table.add_column("Flag", width=8)
 
     for r in results:
         total_req = len(r.scores.matched_required_skills) + len(r.scores.missing_required_skills)

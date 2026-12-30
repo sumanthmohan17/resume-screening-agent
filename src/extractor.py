@@ -12,7 +12,13 @@ from src.models import EDUCATION_LABELS, EducationLevel, ParsedResume
 # Canonical skill -> accepted synonyms / abbreviations
 SKILL_ALIASES: dict[str, list[str]] = {
     "python": ["python", "python3", "py"],
-    "machine learning": ["machine learning", "ml engineer", "ml fundamentals", "supervised learning"],
+    "machine learning": [
+        "machine learning",
+        "ml",
+        "ml engineer",
+        "ml fundamentals",
+        "supervised learning",
+    ],
     "deep learning": ["deep learning", "neural networks", "neural network"],
     "nlp": ["nlp", "natural language processing", "computational linguistics", "text mining"],
     "pytorch": ["pytorch", "torch"],
@@ -258,8 +264,9 @@ def detect_keyword_stuffing(
         if words[i] == words[i - 1] and len(words[i]) >= 2:
             consecutive_repeats[words[i]] += 1
 
-    # 2. Check high raw counts for individual technical skills
-    excessive_skills = {k: v for k, v in skill_counts.items() if v >= 4}
+    # 2. Check extreme repetition of individual technical skills (6+ occurrences across >=4 skills)
+    # Mentioning a core skill 3-5 times (summary + 2 bullets + skills) is normal in short AI resumes.
+    extreme_skills = {k: v for k, v in skill_counts.items() if v >= 6}
     total_skill_hits = sum(skill_counts.values())
     density = total_skill_hits / max(word_count, 1)
 
@@ -267,11 +274,13 @@ def detect_keyword_stuffing(
     if len(consecutive_repeats) >= 3:
         top = ", ".join(f"{w} ({c + 1}x)" for w, c in consecutive_repeats.most_common(5))
         reasons.append(f"adjacent duplicates [{top}]")
-    if len(excessive_skills) >= 3:
-        top = ", ".join(f"{k} ({v}x)" for k, v in sorted(excessive_skills.items(), key=lambda x: -x[1])[:5])
-        reasons.append(f"repeated skills [{top}]")
-    if density >= 0.25 and total_skill_hits >= 15:
-        reasons.append(f"high skill-keyword density ({density:.0%})")
+    if len(extreme_skills) >= 4:
+        top = ", ".join(
+            f"{k} ({v}x)" for k, v in sorted(extreme_skills.items(), key=lambda x: -x[1])[:5]
+        )
+        reasons.append(f"extreme repeated skills [{top}]")
+    if density >= 0.40 and total_skill_hits >= 20:
+        reasons.append(f"extreme skill-keyword density ({density:.0%})")
 
     if reasons:
         return True, "Keyword stuffing detected: " + "; ".join(reasons)

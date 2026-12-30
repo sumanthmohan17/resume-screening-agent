@@ -100,11 +100,19 @@ def test_keyword_stuffing_flag_on_adversarial_sample() -> None:
     assert flagged is True
     assert "Keyword stuffing" in detail
 
-    strong_path = ROOT / "data" / "resumes" / "03_rohan_kulkarni_semantic_switcher.txt"
-    strong_text, _ = extract_document_text(strong_path)
-    _, strong_counts = extract_skills(strong_text)
-    strong_flagged, _ = detect_keyword_stuffing(strong_text, strong_counts, len(strong_text.split()))
-    assert strong_flagged is False
+    for legitimate_name in (
+        "01_arjun_nair_strong_ml.pdf",
+        "02_priya_menon_strong_research.docx",
+        "03_rohan_kulkarni_semantic_switcher.txt",
+        "06_ananya_sharma_junior_potential.txt",
+        "13_siddharth_joshi_phd_theory.pdf",
+    ):
+        legit_text, _ = extract_document_text(ROOT / "data" / "resumes" / legitimate_name)
+        _, legit_counts = extract_skills(legit_text)
+        legit_flagged, legit_detail = detect_keyword_stuffing(
+            legit_text, legit_counts, len(legit_text.split())
+        )
+        assert legit_flagged is False, f"False positive on {legitimate_name}: {legit_detail}"
 
 
 def test_scoring_ranks_strong_above_weak_and_penalizes_stuffing() -> None:
