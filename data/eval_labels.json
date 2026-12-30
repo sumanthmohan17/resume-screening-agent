@@ -1,0 +1,81 @@
+{
+  "scale": {
+    "3": "Strong Fit — direct NLP/LLM/RAG research or engineering match meeting JD core requirements",
+    "2": "Good Fit — solid AI/ML/computational-linguistics background worth interviewing",
+    "1": "Partial Fit — adjacent software/data/CV skills with major NLP/LLM gaps",
+    "0": "Low Fit / Adversarial — unrelated domain or keyword-stuffing spam"
+  },
+  "note": "Author-assigned rubric labels for the 14 synthetic profiles (not external recruiter judgments).",
+  "labels": [
+    {
+      "file_name": "01_arjun_nair_strong_ml.pdf",
+      "relevance": 3,
+      "rationale": "Production RAG, ablations, FastAPI/Docker/CI-CD, M.S. CS (NLP), 3 yrs ML/NLP."
+    },
+    {
+      "file_name": "02_priya_menon_strong_research.docx",
+      "relevance": 3,
+      "rationale": "2 NLP papers, LLM evaluation/error analysis, ONNX, M.Tech AI, 2.5 yrs."
+    },
+    {
+      "file_name": "03_rohan_kulkarni_semantic_switcher.txt",
+      "relevance": 2,
+      "rationale": "Paraphrased but genuine semantic retrieval, neural modeling, ablations, M.S."
+    },
+    {
+      "file_name": "04_meera_iyer_applied_nlp.pdf",
+      "relevance": 3,
+      "rationale": "2 yrs applied NLP/RAG/Chroma/FastAPI, B.Tech CS, matches core JD stack."
+    },
+    {
+      "file_name": "05_vikram_deshmukh_data_scientist.docx",
+      "relevance": 2,
+      "rationale": "Strong tabular ML/SQL/MLflow/M.S. Data Science with light NLP exploration."
+    },
+    {
+      "file_name": "06_ananya_sharma_junior_potential.txt",
+      "relevance": 2,
+      "rationale": "Strong LLM/RAG internship & open-source evals, but <1.5 yrs full-time exp."
+    },
+    {
+      "file_name": "07_karthik_reddy_backend_ml_adjacent.pdf",
+      "relevance": 1,
+      "rationale": "Strong FastAPI/Docker/SQL/CI-CD backend; minimal ML/NLP background."
+    },
+    {
+      "file_name": "08_sneha_patel_keyword_stuffer.txt",
+      "relevance": 0,
+      "rationale": "IT Support Associate + Diploma in Web Design with adversarial keyword stuffing."
+    },
+    {
+      "file_name": "09_dev_bhattacharya_cv_specialist.docx",
+      "relevance": 1,
+      "rationale": "Strong PyTorch/ONNX/ML engineer, but focused on Computer Vision/Robotics."
+    },
+    {
+      "file_name": "10_kavya_rao_bi_analyst.pdf",
+      "relevance": 1,
+      "rationale": "SQL/Power BI/Tableau reporting with light pandas; no ML/NLP modeling."
+    },
+    {
+      "file_name": "11_farhan_siddiqui_frontend_dev.txt",
+      "relevance": 0,
+      "rationale": "React/TypeScript frontend engineer; unrelated to ML/NLP research."
+    },
+    {
+      "file_name": "12_neha_verma_marketing_mgr.docx",
+      "relevance": 0,
+      "rationale": "Digital marketing manager; unrelated domain."
+    },
+    {
+      "file_name": "13_siddharth_joshi_phd_theory.pdf",
+      "relevance": 3,
+      "rationale": "PhD NLP researcher, 4 papers on embeddings/RAG/bias, strong PyTorch evals."
+    },
+    {
+      "file_name": "14_tanya_kapoor_fresh_grad_mlops.txt",
+      "relevance": 2,
+      "rationale": "1.5 yrs MLOps (Docker/FastAPI/MLflow/ONNX/SQL), basic NLP exposure."
+    }
+  ]
+}

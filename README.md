@@ -8,6 +8,19 @@ Built for the **Rooman AI Challenge — 24-Hour AI Agent Challenge (Junior AI Re
 
 ---
 
+## Architecture
+
+```mermaid
+flowchart LR
+    A["JD + jd_config.json\n+ Resumes (.pdf/.docx/.txt/.md)"] --> B["Parser\n(src/parser.py)"]
+    B --> C["Extractor\n(src/extractor.py)\nSkills, Dates, Edu,\nStuffing Detector"]
+    C --> D["Hybrid Scorer\n(src/scorer.py)\nBGE-small ONNX + TF-IDF\n+ Rubric − Penalty"]
+    D --> E["Groq LLM Explainer\n(src/explainer.py)\nopenai/gpt-oss-20b\n(or offline fallback)"]
+    E --> F["CLI & Exports\n(src/cli.py)\nRich Table + CSV / JSON\n+ Ablation Report"]
+```
+
+---
+
 ## Highlights
 
 - **Multi-format parsing:** Extracts text from `.pdf` (`pypdf`), `.docx` (`python-docx`, including tables), `.txt`, and `.md` with graceful warnings for empty/corrupt files.
@@ -28,15 +41,18 @@ resume-screening-agent/
 │   ├── job_description.txt        # Target JD (Junior AI Research Associate)
 │   ├── jd_config.json             # Structured required/preferred skills, min yrs, education
 │   ├── weights.default.json       # Default customizable scoring weights
+│   ├── eval_labels.json           # Author-assigned rubric grades (0–3) for IR metrics
 │   └── resumes/                   # 14 synthetic resumes (.pdf, .docx, .txt)
 ├── output/                        # Committed live Groq sample run outputs
 │   ├── ranked_candidates.json     # Full structured results + scores + LLM briefs
 │   ├── ranked_candidates.csv      # Spreadsheet-ready shortlist
 │   ├── ablation_report.md         # TF-IDF vs Semantic vs Hybrid rank comparison
-│   └── sensitivity_report.md      # ±0.05 weight perturbation stability report
+│   ├── sensitivity_report.md      # ±0.05 weight perturbation stability report
+│   └── evaluation_metrics.md      # NDCG@5, Precision@5 & Spearman ρ comparison
 ├── scripts/
 │   ├── generate_sample_resumes.py # Pure-Python generator for the 14 sample resumes
-│   └── sensitivity_check.py       # Checks top-5 shortlist stability across weight shifts
+│   ├── sensitivity_check.py       # Checks top-5 shortlist stability across weight shifts
+│   └── evaluate_ranking.py        # Computes IR metrics across 4 ranking variants
 ├── main.py                        # Simple entry point (`python main.py`)
 ├── src/
 │   ├── models.py                  # Pydantic schemas & scoring weights
@@ -48,7 +64,7 @@ resume-screening-agent/
 ├── tests/
 │   ├── test_parser.py             # Parsing, formats, warnings, JD loading (7 tests)
 │   ├── test_extractor.py          # Skills, dates, education, stuffing checks (8 tests)
-│   ├── test_scorer.py             # Weights, calibration, tiers, ranking (6 tests)
+│   ├── test_scorer.py             # Weights, calibration, tiers, IR metrics (7 tests)
 │   └── test_explainer_cli.py      # Groq mock, fallback & end-to-end CLI (6 tests)
 ├── SCORING_METHODOLOGY.md         # Formula, weights, model rationale & ablation findings
 ├── requirements.txt               # Pinned dependencies
@@ -125,6 +141,9 @@ python main.py --weights data/weights.default.json
 # Run weight sensitivity stability check (±0.05 on all 6 weights)
 python scripts/sensitivity_check.py
 
+# Compute NDCG@5, Precision@5 & Spearman ρ across 4 pipeline variants
+python scripts/evaluate_ranking.py
+
 # Run fast TF-IDF-only debug mode (skips embedding model)
 python main.py --no-embeddings --no-llm
 ```
@@ -135,7 +154,7 @@ python main.py --no-embeddings --no-llm
 pytest -v
 ```
 
-All 27 tests run completely offline without an API key (split across 4 files in `tests/`), and run automatically on every push via [GitHub Actions CI](.github/workflows/tests.yml).
+All 28 tests run completely offline without an API key (split across 4 files in `tests/`), and run automatically on every push via [GitHub Actions CI](.github/workflows/tests.yml).
 
 ---
 
@@ -190,7 +209,7 @@ Example saved Groq LLM JSON output from [`output/ranked_candidates.json`](output
 }
 ```
 
-All 14 candidates in `output/ranked_candidates.json` and `output/ranked_candidates.csv` were generated live via `openai/gpt-oss-20b` (`14/14` `groq_llm`, zero fallbacks). See [`output/ablation_report.md`](output/ablation_report.md) for the method comparison and [`output/sensitivity_report.md`](output/sensitivity_report.md) for weight stability (**12/12** ±0.05 perturbations preserved both the exact Top-5 set and exact Top-5 order).
+All 14 candidates in `output/ranked_candidates.json` and `output/ranked_candidates.csv` were generated live via `openai/gpt-oss-20b` (`14/14` `groq_llm`, zero fallbacks). See [`output/ablation_report.md`](output/ablation_report.md) for the method comparison, [`output/evaluation_metrics.md`](output/evaluation_metrics.md) for quantitative IR metrics (`NDCG@5` jumped from **`0.807` → `0.976`**, `Precision@5` **`0.80` → `1.00`**, Spearman ρ **`0.647` → `0.830`** after adding the stuffing penalty), and [`output/sensitivity_report.md`](output/sensitivity_report.md) for weight stability (**12/12** ±0.05 perturbations preserved both the exact Top-5 set and exact Top-5 order).
 
 ---
 

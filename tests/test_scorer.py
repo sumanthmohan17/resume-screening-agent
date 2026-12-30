@@ -118,3 +118,13 @@ def test_load_weights_from_json_and_missing(tmp_path: Path) -> None:
 
     with pytest.raises(FileNotFoundError):
         load_weights(tmp_path / "does_not_exist.json")
+
+
+def test_ir_evaluation_metrics() -> None:
+    from scripts.evaluate_ranking import ndcg_at_k, precision_at_k, spearman_correlation
+
+    assert ndcg_at_k([3, 2, 1, 0], [3, 2, 1, 0], k=3) == pytest.approx(1.0)
+    assert ndcg_at_k([0, 0, 0], [3, 2, 1], k=3) == pytest.approx(0.0)
+    assert precision_at_k([3, 2, 0, 1, 2], k=5, threshold=2) == pytest.approx(0.6)
+    assert spearman_correlation([4.0, 3.0, 2.0, 1.0], [3, 2, 1, 0]) == pytest.approx(1.0)
+    assert spearman_correlation([1.0, 2.0, 3.0, 4.0], [3, 2, 1, 0]) == pytest.approx(-1.0)
