@@ -1,0 +1,39 @@
+{
+  "title": "Junior AI Research Associate (NLP & Applied LLMs)",
+  "min_years_experience": 1.5,
+  "preferred_education": "masters",
+  "required_skills": [
+    "python",
+    "machine learning",
+    "nlp",
+    "pytorch",
+    "scikit-learn",
+    "transformers",
+    "rag",
+    "llm",
+    "sql",
+    "pandas",
+    "git"
+  ],
+  "preferred_skills": [
+    "fastapi",
+    "docker",
+    "hugging face",
+    "embeddings",
+    "vector database",
+    "mlflow",
+    "pytest",
+    "onnx",
+    "evaluation",
+    "ci/cd",
+    "numpy"
+  ],
+  "domain_keywords": [
+    "benchmark",
+    "ablation",
+    "error analysis",
+    "hallucination",
+    "semantic search",
+    "research"
+  ]
+}

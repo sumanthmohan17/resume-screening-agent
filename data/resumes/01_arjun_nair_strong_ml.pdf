@@ -1,0 +1,68 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Length 1792 >>
+stream
+BT
+/F1 9.5 Tf
+48 756 Td
+13 TL
+(ARJUN NAIR) Tj T*
+(arjun.nair@example.com | +91-90000-00101 | Bengaluru, India | github.com/arjun-nair-demo) Tj T*
+() Tj T*
+(SUMMARY) Tj T*
+(Applied ML & NLP Engineer with 3 years of experience building RAG pipelines, semantic) Tj T*
+(search systems, and reproducible LLM evaluation harnesses in Python and PyTorch.) Tj T*
+() Tj T*
+(EXPERIENCE) Tj T*
+(ML Research Engineer - DeccanAI Labs \(Jul 2024 - Dec 2026\)) Tj T*
+(- Designed and benchmarked a multi-stage RAG pipeline using Hugging Face Transformers, BGE) Tj T*
+(embeddings, and FAISS vector database over 250K technical documents; improved recall@5) Tj T*
+(from 0.68 to 0.87.) Tj T*
+(- Ran systematic ablations comparing lexical BM25/TF-IDF, dense embeddings, and) Tj T*
+(cross-encoder reranking; documented latency and hallucination tradeoffs.) Tj T*
+(- Productionized inference endpoints using FastAPI, Docker, and GitHub Actions CI/CD;) Tj T*
+(wrote automated unit tests with pytest.) Tj T*
+() Tj T*
+(Data Science Engineer - Narmada Analytics \(Jun 2023 - Jun 2024\)) Tj T*
+(- Built NLP classification and entity extraction models using PyTorch, scikit-learn,) Tj T*
+(pandas, and NumPy.) Tj T*
+(- Queried and cleaned large text corpora with PostgreSQL / SQL and tracked experiments) Tj T*
+(with MLflow and Git.) Tj T*
+() Tj T*
+(EDUCATION) Tj T*
+(M.S. in Computer Science \(Specialization: NLP\), Example Institute of Technology \(2021 -) Tj T*
+(2023\)) Tj T*
+(B.Tech in Computer Science, Example State University \(2017 - 2021\)) Tj T*
+() Tj T*
+(SKILLS) Tj T*
+(Python, PyTorch, Hugging Face, Transformers, NLP, LLM, RAG, Embeddings, Vector Database) Tj T*
+(\(FAISS, Chroma\), scikit-learn, pandas, NumPy, SQL, FastAPI, Docker, ONNX, MLflow, pytest,) Tj T*
+(Git, CI/CD, Evaluation Benchmarks) Tj T*
+ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000000311 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+2155
+%%EOF

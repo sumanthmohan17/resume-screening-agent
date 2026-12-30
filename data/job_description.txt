@@ -1,0 +1,28 @@
+Job Title: Junior AI Research Associate (NLP & Applied LLMs)
+Location: Bengaluru, India (Hybrid)
+Employment Type: Full-Time
+
+About the Role
+We are looking for a Junior AI Research Associate to design, evaluate, and ship practical NLP and LLM-powered agent systems. You will turn research papers into clean prototypes, build reproducible evaluation harnesses, and collaborate with engineers to move experiments into production APIs.
+
+Core Responsibilities
+- Build end-to-end NLP and LLM prototypes (RAG pipelines, semantic search, classification, evaluation).
+- Design reproducible offline benchmarks, ablations, and error analyses across models and prompts.
+- Extract, clean, and analyze text datasets using Python and SQL.
+- Package research prototypes as clean, tested Python services (REST APIs, Docker).
+- Communicate methodology, model tradeoffs, and failure modes clearly in written documentation.
+
+Required Qualifications
+- Bachelor's or Master's degree in Computer Science, Data Science, AI, Mathematics, or a related field.
+- 1.5+ years of hands-on experience (including substantial research/applied internships) in Python and ML/NLP.
+- Strong proficiency in Python, machine learning fundamentals (scikit-learn), and deep learning (PyTorch).
+- Practical experience with NLP / Transformer models (Hugging Face), embeddings, or LLM application patterns (RAG / prompt engineering).
+- Familiarity with SQL and data wrangling (pandas, NumPy).
+- Solid habit of version control (Git) and writing reproducible experiments.
+
+Preferred Qualifications
+- Master's degree or PhD in AI/ML/NLP or published research / technical blog posts.
+- Experience serving ML models via FastAPI and containerizing with Docker.
+- Experience with vector databases (FAISS, Chroma, Qdrant), ONNX runtime, or evaluation frameworks.
+- Familiarity with MLOps basics (MLflow, CI/CD, unit testing with pytest).
+- Strong intuition for bias, hallucination mitigation, and model-selection tradeoffs.

@@ -1,0 +1,17 @@
+FARHAN SIDDIQUI
+farhan.siddiqui@example.com | +91-90000-00111 | Noida, India
+
+SUMMARY
+Frontend Developer with 2.5 years of experience crafting responsive web interfaces using React, TypeScript, Next.js, and Tailwind CSS.
+
+EXPERIENCE
+Frontend Engineer — Yamuna Web Studio (May 2024 - Dec 2026)
+- Built accessible SaaS dashboards with React, TypeScript, GraphQL, and automated Playwright UI tests.
+- Collaborated closely with designers on Figma-to-code handoffs and Core Web Vitals optimization.
+- Used Git and GitHub Actions CI/CD for frontend deployments.
+
+EDUCATION
+B.Tech in Information Technology, Example Engineering Institute (2020 - 2024)
+
+SKILLS
+JavaScript, TypeScript, React, Next.js, HTML, CSS, Tailwind CSS, GraphQL, Node.js, Git, CI/CD, Playwright, Figma

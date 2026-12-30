@@ -1,0 +1,22 @@
+ROHAN KULKARNI
+rohan.kulkarni@example.com | +91-90000-00103 | Pune, India
+
+PROFILE
+Quantitative Computational Scientist transitioning into applied language technologies. 3 years building statistical text analysis, neural language modeling, document similarity engines, and containerized prediction microservices.
+
+EXPERIENCE
+Quantitative Analyst & Computational Linguist — Western FinTech Demo (Aug 2023 - Dec 2026)
+- Built document indexing and meaning-based retrieval pipelines over analyst memos, pairing classical term weighting with pretrained neural text encoders so synonyms and paraphrases matched accurately.
+- Designed controlled offline experiments, A/B ablations, and failure-case audits to verify model reliability and reduce fabricated summaries in automated briefing tools.
+- Authored clean Python data ingestion workflows reading relational warehouses (PostgreSQL), tabular manipulation, and automated regression checks prior to every release.
+- Packaged scoring models as REST web services inside reproducible Linux containers, managed collaboratively using source control branches and code reviews.
+
+Research Assistant — Computational Semantics Group (Jul 2022 - Jul 2023)
+- Implemented gradient-based neural classifiers from scratch and evaluated bias across demographic subsets using precision/recall and calibration curves.
+
+EDUCATION
+M.S. in Computational Mathematics, Example University Pune (2020 - 2022)
+B.Sc. in Mathematics & Computer Applications, Example College (2017 - 2020)
+
+TECHNICAL AREAS
+Python, neural networks, statistical modeling, semantic retrieval, contextual language representations, grounded generation, relational queries, tabular data analysis, REST services, containerization, automated testing, reproducible research, error analysis, Git

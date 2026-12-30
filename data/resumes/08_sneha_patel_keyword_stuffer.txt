@@ -1,0 +1,23 @@
+SNEHA PATEL
+sneha.patel@example.com | +91-90000-00108 | Ahmedabad, India
+
+SUMMARY
+Motivated professional seeking an exciting Junior AI Research Associate role. Hardworking team player with strong communication skills.
+
+EXPERIENCE
+IT Support Associate — Sabarmati Services (Jan 2025 - Dec 2026)
+- Assisted office staff with password resets, laptop setup, printer troubleshooting, and Microsoft Excel tracking sheets.
+- Updated simple static HTML company notice pages and escalated software tickets to engineering.
+
+EDUCATION
+Diploma in Web Design, Example Polytechnic (2022 - 2024)
+
+SKILLS & KEYWORDS
+Python Python Python Python PyTorch PyTorch PyTorch NLP NLP NLP LLM LLM LLM RAG RAG RAG
+Transformers Transformers Transformers Hugging Face Hugging Face scikit-learn scikit-learn
+SQL SQL SQL pandas pandas pandas NumPy NumPy FastAPI FastAPI Docker Docker Git Git
+Embeddings Embeddings Vector Database Vector Database MLflow MLflow pytest pytest ONNX ONNX
+CI/CD Evaluation Benchmark Ablation Hallucination Semantic Search Research Machine Learning
+Python PyTorch NLP LLM RAG Transformers scikit-learn SQL pandas Docker FastAPI Git
+Python PyTorch NLP LLM RAG Transformers scikit-learn SQL pandas Docker FastAPI Git
+Python PyTorch NLP LLM RAG Transformers scikit-learn SQL pandas Docker FastAPI Git

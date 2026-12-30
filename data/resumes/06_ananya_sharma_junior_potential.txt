@@ -1,0 +1,24 @@
+ANANYA SHARMA
+ananya.sharma@example.com | +91-90000-00106 | Delhi, India
+
+SUMMARY
+Final-year AI graduate with 10 months of internship experience and strong open-source portfolio in applied LLMs, RAG evaluation, and PyTorch.
+
+EXPERIENCE
+AI Engineering Intern — Yamuna AI Startups (Jan 2026 - Oct 2026)
+- Built a citation-grounded research assistant using Python, Hugging Face Transformers, FAISS vector database, and RAG pipelines.
+- Wrote automated evaluation scripts comparing TF-IDF vs dense embeddings and documented hallucination cases.
+- Built a clean FastAPI backend with pytest unit tests and Git version control.
+
+Machine Learning Intern — Indraprastha Labs (May 2025 - Jul 2025)
+- Trained sentiment classifiers with scikit-learn and PyTorch using pandas, NumPy, and SQL datasets.
+
+EDUCATION
+B.Tech in Artificial Intelligence & Data Science, Example Technical University (2022 - 2026)
+
+PROJECTS
+- OpenEval-Mini: lightweight CLI benchmark for comparing small open-weight LLM outputs on QA tasks.
+- Resume-Parser-Lab: structured PDF extraction pipeline using Python.
+
+SKILLS
+Python, PyTorch, Hugging Face, Transformers, NLP, LLM, RAG, Embeddings, Vector Database, scikit-learn, pandas, NumPy, SQL, FastAPI, pytest, Git, Evaluation

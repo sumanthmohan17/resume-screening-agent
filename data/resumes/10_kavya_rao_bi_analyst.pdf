@@ -1,0 +1,56 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Length 941 >>
+stream
+BT
+/F1 9.5 Tf
+48 756 Td
+13 TL
+(KAVYA RAO) Tj T*
+(kavya.rao@example.com | +91-90000-00110 | Mysuru, India) Tj T*
+() Tj T*
+(SUMMARY) Tj T*
+(Business Intelligence Analyst with 2 years of experience writing SQL queries, creating) Tj T*
+(executive Power BI dashboards, and automating spreadsheet reporting.) Tj T*
+() Tj T*
+(EXPERIENCE) Tj T*
+(BI Analyst - Chamundi Retail \(Jun 2024 - Dec 2026\)) Tj T*
+(- Built weekly sales and retention dashboards in Power BI and Tableau backed by SQL data) Tj T*
+(warehouses.) Tj T*
+(- Used Python and pandas occasionally to clean CSV exports and run descriptive statistics.) Tj T*
+(- Presented KPI trends and cohort reports to non-technical stakeholders.) Tj T*
+() Tj T*
+(EDUCATION) Tj T*
+(B.Sc. in Statistics, Example University Mysuru \(2021 - 2024\)) Tj T*
+() Tj T*
+(SKILLS) Tj T*
+(SQL, Power BI, Tableau, Excel, pandas, Python \(intermediate\), Statistics, Reporting, Data) Tj T*
+(Visualization) Tj T*
+ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000000311 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+1303
+%%EOF

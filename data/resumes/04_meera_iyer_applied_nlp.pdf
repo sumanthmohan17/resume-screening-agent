@@ -1,0 +1,62 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Length 1369 >>
+stream
+BT
+/F1 9.5 Tf
+48 756 Td
+13 TL
+(MEERA IYER) Tj T*
+(meera.iyer@example.com | +91-90000-00104 | Chennai, India) Tj T*
+() Tj T*
+(SUMMARY) Tj T*
+(NLP Engineer with 2 years of experience shipping semantic search, document QA, and text) Tj T*
+(classification products using Python, Hugging Face, and vector search.) Tj T*
+() Tj T*
+(EXPERIENCE) Tj T*
+(Associate NLP Engineer - Coromandel Cloud \(Jan 2025 - Dec 2026\)) Tj T*
+(- Implemented a customer-support RAG assistant using embeddings, Chroma vector database,) Tj T*
+(and LLM prompt templates.) Tj T*
+(- Built baseline classifiers with scikit-learn and pandas; evaluated precision, recall,) Tj T*
+(and groundedness on curated test sets.) Tj T*
+(- Deployed REST inference APIs using FastAPI and maintained source code with Git.) Tj T*
+() Tj T*
+(Software Engineer Intern \(ML\) - Marina Data \(Jun 2024 - Dec 2024\)) Tj T*
+(- Wrote SQL extraction pipelines and NumPy preprocessing scripts for 100K+ support) Tj T*
+(transcripts.) Tj T*
+(- Assisted with PyTorch experiments and Docker container setup.) Tj T*
+() Tj T*
+(EDUCATION) Tj T*
+(B.Tech in Computer Science and Engineering, Example University Chennai \(2020 - 2024\)) Tj T*
+() Tj T*
+(SKILLS) Tj T*
+(Python, NLP, Machine Learning, scikit-learn, PyTorch, Hugging Face, Transformers, RAG,) Tj T*
+(LLM, Embeddings, Chroma, SQL, pandas, NumPy, FastAPI, Docker, Git) Tj T*
+ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000000311 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+1732
+%%EOF

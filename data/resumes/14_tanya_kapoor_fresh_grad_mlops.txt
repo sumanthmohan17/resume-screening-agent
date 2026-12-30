@@ -1,0 +1,18 @@
+TANYA KAPOOR
+tanya.kapoor@example.com | +91-90000-00114 | Chandigarh, India
+
+SUMMARY
+Junior MLOps & Data Engineer with 1.5 years of experience deploying scikit-learn models, building SQL pipelines, automating MLflow tracking, and maintaining Dockerized FastAPI services.
+
+EXPERIENCE
+Junior MLOps Engineer — Shivalik Cloud Tech (Jun 2025 - Dec 2026)
+- Containerized tabular ML inference services with Docker and FastAPI, wired into GitHub Actions CI/CD pipelines.
+- Automated model registry workflows using MLflow, pytest unit tests, and Git.
+- Maintained data preprocessing jobs in Python, pandas, NumPy, and SQL.
+- Completed one internal experiment serving a small sentence-embedding endpoint via ONNX Runtime.
+
+EDUCATION
+B.Tech in Data Science, Example University Chandigarh (2021 - 2025)
+
+SKILLS
+Python, Machine Learning, scikit-learn, pandas, NumPy, SQL, FastAPI, Docker, MLflow, CI/CD, pytest, ONNX, Embeddings (basic), Git
