@@ -1,5 +1,7 @@
 # Resume Screening Agent (Hybrid NLP + LLM)
 
+[![Tests](https://github.com/sumanthmohan17/resume-screening-agent/actions/workflows/tests.yml/badge.svg)](https://github.com/sumanthmohan17/resume-screening-agent/actions/workflows/tests.yml)
+
 > **Takes** a job description and a folder of resumes (`.pdf`, `.docx`, `.txt`, `.md`) and **produces** a reproducible, scored, and ranked candidate shortlist with evidence-grounded Groq LLM briefs, interview questions, CSV/JSON exports, and a method ablation report.
 
 Built for the **Rooman AI Challenge — 24-Hour AI Agent Challenge (Junior AI Research Associate)**.
@@ -25,13 +27,16 @@ resume-screening-agent/
 ├── data/
 │   ├── job_description.txt        # Target JD (Junior AI Research Associate)
 │   ├── jd_config.json             # Structured required/preferred skills, min yrs, education
+│   ├── weights.default.json       # Default customizable scoring weights
 │   └── resumes/                   # 14 synthetic resumes (.pdf, .docx, .txt)
 ├── output/                        # Committed live Groq sample run outputs
 │   ├── ranked_candidates.json     # Full structured results + scores + LLM briefs
 │   ├── ranked_candidates.csv      # Spreadsheet-ready shortlist
-│   └── ablation_report.md         # TF-IDF vs Semantic vs Hybrid rank comparison
+│   ├── ablation_report.md         # TF-IDF vs Semantic vs Hybrid rank comparison
+│   └── sensitivity_report.md      # ±0.05 weight perturbation stability report
 ├── scripts/
-│   └── generate_sample_resumes.py # Pure-Python generator for the 14 sample resumes
+│   ├── generate_sample_resumes.py # Pure-Python generator for the 14 sample resumes
+│   └── sensitivity_check.py       # Checks top-5 shortlist stability across weight shifts
 ├── src/
 │   ├── models.py                  # Pydantic schemas & scoring weights
 │   ├── parser.py                  # PDF / DOCX / TXT / MD loader & normalizer
@@ -42,7 +47,7 @@ resume-screening-agent/
 ├── tests/
 │   ├── test_parser.py             # Parsing, formats, warnings, JD loading (7 tests)
 │   ├── test_extractor.py          # Skills, dates, education, stuffing checks (8 tests)
-│   ├── test_scorer.py             # Weights, calibration, tiers, ranking (5 tests)
+│   ├── test_scorer.py             # Weights, calibration, tiers, ranking (6 tests)
 │   └── test_explainer_cli.py      # Groq mock, fallback & end-to-end CLI (6 tests)
 ├── SCORING_METHODOLOGY.md         # Formula, weights, model rationale & ablation findings
 ├── requirements.txt               # Pinned dependencies
@@ -112,6 +117,12 @@ python -m src.cli --model openai/gpt-oss-120b --top-k 10
 # Screen a custom JD and resume folder
 python -m src.cli --jd path/to/jd.txt --jd-config path/to/jd_config.json --resumes path/to/resumes --output path/to/out
 
+# Override scoring weights without editing code
+python -m src.cli --weights data/weights.default.json
+
+# Run weight sensitivity stability check (±0.05 on all 6 weights)
+python -m scripts.sensitivity_check
+
 # Run fast TF-IDF-only debug mode (skips embedding model)
 python -m src.cli --no-embeddings --no-llm
 ```
@@ -122,7 +133,7 @@ python -m src.cli --no-embeddings --no-llm
 python -m pytest -v
 ```
 
-All 26 tests run completely offline without an API key (split across 4 files in `tests/`).
+All 27 tests run completely offline without an API key (split across 4 files in `tests/`), and run automatically on every push via [GitHub Actions CI](.github/workflows/tests.yml).
 
 ---
 
@@ -177,7 +188,7 @@ Example saved Groq LLM JSON output from [`output/ranked_candidates.json`](output
 }
 ```
 
-All 14 candidates in `output/ranked_candidates.json` and `output/ranked_candidates.csv` were generated live via `openai/gpt-oss-20b` (`14/14` `groq_llm`, zero fallbacks). See [`output/ablation_report.md`](output/ablation_report.md) for the full method comparison.
+All 14 candidates in `output/ranked_candidates.json` and `output/ranked_candidates.csv` were generated live via `openai/gpt-oss-20b` (`14/14` `groq_llm`, zero fallbacks). See [`output/ablation_report.md`](output/ablation_report.md) for the method comparison and [`output/sensitivity_report.md`](output/sensitivity_report.md) for weight stability (**12/12** ±0.05 perturbations preserved both the exact Top-5 set and exact Top-5 order).
 
 ---
 

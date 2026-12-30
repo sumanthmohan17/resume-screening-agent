@@ -9,7 +9,7 @@ from pathlib import Path
 from docx import Document
 from pypdf import PdfReader
 
-from src.models import JDRequirements
+from src.models import JDRequirements, ScoringWeights
 
 SUPPORTED_EXTENSIONS = {".pdf", ".docx", ".txt", ".md"}
 
@@ -131,3 +131,13 @@ def load_job_description(jd_path: Path, jd_config_path: Path | None = None) -> J
     first_line = raw_text.splitlines()[0]
     title = re.sub(r"^job\s*title\s*:\s*", "", first_line, flags=re.IGNORECASE).strip()
     return JDRequirements(title=title or "Target Role", raw_text=raw_text)
+
+
+def load_weights(weights_path: Path | None = None) -> ScoringWeights:
+    """Load custom scoring weights from JSON, or return normalized defaults."""
+    if weights_path is None:
+        return ScoringWeights().normalized()
+    if not weights_path.exists():
+        raise FileNotFoundError(f"Weights config file not found: {weights_path}")
+    data = json.loads(weights_path.read_text(encoding="utf-8"))
+    return ScoringWeights(**data).normalized()

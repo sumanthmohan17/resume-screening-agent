@@ -8,7 +8,7 @@ import pytest
 
 from src.extractor import parse_resume_to_model
 from src.models import ScoringWeights
-from src.parser import extract_document_text, load_job_description
+from src.parser import extract_document_text, load_job_description, load_weights
 from src.scorer import (
     BGE_SIM_CEIL,
     BGE_SIM_FLOOR,
@@ -101,3 +101,20 @@ def test_scoring_ranks_strong_above_stuffer_and_unrelated() -> None:
     assert strong_score > mkt_score
     assert breakdowns[1].stuffing_penalty == 25.0
     assert sorted(tfidf_ranks) == [1, 2, 3]
+
+
+def test_load_weights_from_json_and_missing(tmp_path: Path) -> None:
+    default_w = load_weights(None)
+    assert default_w.semantic_similarity == pytest.approx(0.30)
+
+    custom_file = tmp_path / "weights.json"
+    custom_file.write_text(
+        '{"semantic_similarity": 2, "tfidf_similarity": 1, "required_skills": 2, '
+        '"preferred_skills": 1, "experience": 1, "education": 1}',
+        encoding="utf-8",
+    )
+    loaded = load_weights(custom_file)
+    assert loaded.semantic_similarity == pytest.approx(0.25)
+
+    with pytest.raises(FileNotFoundError):
+        load_weights(tmp_path / "does_not_exist.json")

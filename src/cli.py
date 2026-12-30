@@ -19,7 +19,7 @@ from rich.table import Table
 from src.explainer import CandidateExplainer, DEFAULT_GROQ_MODEL
 from src.extractor import parse_resume_to_model
 from src.models import CandidateResult, ScoringWeights
-from src.parser import extract_document_text, load_job_description, load_resume_files
+from src.parser import extract_document_text, load_job_description, load_resume_files, load_weights
 from src.scorer import classify_tier, score_candidates
 
 console = Console(width=105)
@@ -225,6 +225,7 @@ def run_pipeline(
     embedding_model: str | None = None,
     disable_embeddings: bool = False,
     top_k_details: int = 5,
+    weights_path: Path | None = None,
 ) -> list[CandidateResult]:
     jd = load_job_description(jd_path, jd_config_path)
     files = load_resume_files(resumes_dir)
@@ -243,7 +244,7 @@ def run_pipeline(
         parsed_resumes.append(parsed)
 
     resolved_embed_model = embedding_model or os.getenv("EMBEDDING_MODEL") or "BAAI/bge-small-en-v1.5"
-    weights = ScoringWeights()
+    weights = load_weights(weights_path)
     breakdowns, tfidf_ranks, semantic_ranks, embed_label = score_candidates(
         jd=jd,
         resumes=parsed_resumes,
@@ -338,6 +339,7 @@ def build_arg_parser() -> argparse.ArgumentParser:
     parser.add_argument("--jd-config", type=Path, default=Path("data/jd_config.json"))
     parser.add_argument("--resumes", type=Path, default=Path("data/resumes"))
     parser.add_argument("--output", type=Path, default=Path("output"))
+    parser.add_argument("--weights", type=Path, default=None, help="Optional JSON file overriding scoring weights.")
     parser.add_argument("--top-k", type=int, default=5, help="Number of detailed briefs to print.")
     parser.add_argument("--no-llm", action="store_true", help="Force deterministic offline explanations.")
     parser.add_argument("--no-embeddings", action="store_true", help="Use TF-IDF only (faster debug run).")
@@ -366,6 +368,7 @@ def main(argv: list[str] | None = None) -> int:
             embedding_model=args.embed_model,
             disable_embeddings=args.no_embeddings,
             top_k_details=args.top_k,
+            weights_path=args.weights,
         )
         return 0
     except Exception as exc:

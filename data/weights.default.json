@@ -1,0 +1,8 @@
+{
+  "semantic_similarity": 0.30,
+  "tfidf_similarity": 0.15,
+  "required_skills": 0.25,
+  "preferred_skills": 0.10,
+  "experience": 0.12,
+  "education": 0.08
+}
