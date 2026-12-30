@@ -37,6 +37,7 @@ resume-screening-agent/
 ├── scripts/
 │   ├── generate_sample_resumes.py # Pure-Python generator for the 14 sample resumes
 │   └── sensitivity_check.py       # Checks top-5 shortlist stability across weight shifts
+├── main.py                        # Simple entry point (`python main.py`)
 ├── src/
 │   ├── models.py                  # Pydantic schemas & scoring weights
 │   ├── parser.py                  # PDF / DOCX / TXT / MD loader & normalizer
@@ -67,7 +68,8 @@ resume-screening-agent/
 git clone https://github.com/sumanthmohan17/resume-screening-agent.git
 cd resume-screening-agent
 python -m venv .venv
-.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+.\.venv\Scripts\Activate.ps1
+pip install -r requirements.txt
 ```
 
 **macOS / Linux:**
@@ -95,42 +97,42 @@ EMBEDDING_MODEL=BAAI/bge-small-en-v1.5
 
 **Windows (PowerShell):**
 ```powershell
-.\.venv\Scripts\python.exe -X utf8 -m src.cli
+python main.py
 ```
 
 **macOS / Linux:**
 ```bash
-python -m src.cli
+python main.py
 ```
 
-> *First run note:* `fastembed` downloads the compact `BAAI/bge-small-en-v1.5` ONNX model (~130 MB) once and caches it locally.
+> *(Equivalently, `python -m src.cli` works too.)* First run note: `fastembed` downloads the compact `BAAI/bge-small-en-v1.5` ONNX model (~130 MB) once and caches it locally.
 
 ### Useful CLI options
 
 ```bash
 # Force deterministic offline explanations (no API calls)
-python -m src.cli --no-llm
+python main.py --no-llm
 
 # Use a stronger Groq model or show more detailed candidate briefs
-python -m src.cli --model openai/gpt-oss-120b --top-k 10
+python main.py --model openai/gpt-oss-120b --top-k 10
 
 # Screen a custom JD and resume folder
-python -m src.cli --jd path/to/jd.txt --jd-config path/to/jd_config.json --resumes path/to/resumes --output path/to/out
+python main.py --jd path/to/jd.txt --jd-config path/to/jd_config.json --resumes path/to/resumes --output path/to/out
 
 # Override scoring weights without editing code
-python -m src.cli --weights data/weights.default.json
+python main.py --weights data/weights.default.json
 
 # Run weight sensitivity stability check (±0.05 on all 6 weights)
-python -m scripts.sensitivity_check
+python scripts/sensitivity_check.py
 
 # Run fast TF-IDF-only debug mode (skips embedding model)
-python -m src.cli --no-embeddings --no-llm
+python main.py --no-embeddings --no-llm
 ```
 
 ### 4. Run unit tests
 
 ```bash
-python -m pytest -v
+pytest -v
 ```
 
 All 27 tests run completely offline without an API key (split across 4 files in `tests/`), and run automatically on every push via [GitHub Actions CI](.github/workflows/tests.yml).

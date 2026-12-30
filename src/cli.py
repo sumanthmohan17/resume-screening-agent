@@ -350,6 +350,12 @@ def build_arg_parser() -> argparse.ArgumentParser:
 
 
 def main(argv: list[str] | None = None) -> int:
+    # Ensure Unicode box-drawing and arrows render cleanly on Windows cp1252 terminals
+    if hasattr(sys.stdout, "reconfigure"):
+        try:
+            sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+        except Exception:
+            pass
     load_dotenv()
     args = build_arg_parser().parse_args(argv)
     logging.basicConfig(
